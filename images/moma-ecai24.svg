@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 50 1106 790" width="1106" height="790" role="img" aria-labelledby="t d">
+  <title id="t">Multi-objective multi-agent learning: evolutionary and reinforcement learning perspectives</title>
+  <desc id="d">A two-objective space with a Pareto front. A population of solutions spreads along the front, while three reinforcement learning runs each converge to a different point on it.</desc>
+
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c3531"/>
+    </marker>
+    <marker id="step" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#116466"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="860" fill="#ffffff"/>
+
+  <!-- feasible (dominated) region -->
+  <path d="M 170 130 L 300 130 C 610 145, 890 295, 1020 590 L 1020 660 L 170 660 Z" fill="#116466" opacity="0.07"/>
+
+  <!-- axes -->
+  <g stroke="#2c3531" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M 170 660 L 1105 660" marker-end="url(#ax)"/>
+    <path d="M 170 660 L 170 75" marker-end="url(#ax)"/>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#2c3531">
+    <text x="637" y="720" text-anchor="middle">Objective 1</text>
+    <text x="0" y="0" text-anchor="middle" transform="translate(106 368) rotate(-90)">Objective 2</text>
+  </g>
+
+  <!-- Pareto front -->
+  <path d="M 300 130 C 610 145, 890 295, 1020 590" fill="none" stroke="#116466" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="31" fill="#116466">
+    <text x="950" y="145" text-anchor="middle">Pareto front</text>
+    <path d="M 946 170 L 908 383" stroke="#116466" stroke-width="2" fill="none" opacity="0.55"/>
+  </g>
+
+  <!-- evolutionary population: spread along the front -->
+  <g fill="#d9b08c">
+    <circle cx="525" cy="167" r="13"/>
+    <circle cx="764" cy="279" r="13"/>
+    <circle cx="878" cy="376" r="13"/>
+  </g>
+  <g fill="#d9b08c" opacity="0.62">
+    <circle cx="575" cy="250" r="12"/>
+    <circle cx="700" cy="355" r="12"/>
+    <circle cx="820" cy="360" r="12"/>
+    <circle cx="905" cy="455" r="12"/>
+    <circle cx="955" cy="560" r="12"/>
+  </g>
+
+  <!-- reinforcement learning: three runs, each converging to one point on the front -->
+  <g fill="none" stroke="#116466" stroke-width="3" stroke-dasharray="9 9" opacity="0.6">
+    <path d="M 232 492 L 290 415 L 345 340 L 395 245 L 437 146" marker-end="url(#step)"/>
+    <path d="M 430 520 L 495 450 L 560 380 L 625 307 L 689 233" marker-end="url(#step)"/>
+    <path d="M 700 640 L 770 603 L 840 565 L 905 528 L 967 490" marker-end="url(#step)"/>
+  </g>
+  <g fill="#116466">
+    <circle cx="232" cy="492" r="9" opacity="0.45"/>
+    <circle cx="290" cy="415" r="9" opacity="0.6"/>
+    <circle cx="345" cy="340" r="9" opacity="0.72"/>
+    <circle cx="395" cy="245" r="9" opacity="0.85"/>
+    <circle cx="437" cy="146" r="13"/>
+
+    <circle cx="430" cy="520" r="9" opacity="0.45"/>
+    <circle cx="495" cy="450" r="9" opacity="0.6"/>
+    <circle cx="560" cy="380" r="9" opacity="0.72"/>
+    <circle cx="625" cy="307" r="9" opacity="0.85"/>
+    <circle cx="689" cy="233" r="13"/>
+
+    <circle cx="700" cy="640" r="9" opacity="0.45"/>
+    <circle cx="770" cy="603" r="9" opacity="0.6"/>
+    <circle cx="840" cy="565" r="9" opacity="0.72"/>
+    <circle cx="905" cy="528" r="9" opacity="0.85"/>
+    <circle cx="967" cy="490" r="13"/>
+  </g>
+
+  <!-- legend -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" fill="#2c3531">
+    <circle cx="225" cy="800" r="14" fill="#d9b08c"/>
+    <text x="255" y="811">Evolutionary search</text>
+    <circle cx="630" cy="800" r="14" fill="#116466"/>
+    <text x="660" y="811">Reinforcement learning</text>
+  </g>
+</svg>
